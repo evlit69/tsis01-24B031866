@@ -1,0 +1,16 @@
+flowchart TD
+    A([Start]) --> B[Open login page]
+    B --> C{Is user registered?}
+
+    C -->|Yes| D[Enter login credentials]
+    C -->|No| E[Complete registration]
+
+    D --> F[Authenticate user]
+    F --> G{Authentication successful?}
+    G -->|No| D
+    G -->|Yes| H[Open profile editor]
+
+    E --> H
+    H --> I[Edit personal page]
+    I --> J[Publish personal page]
+    J --> K([End])

@@ -1,4 +1,4 @@
-# Architecture
+# Design
 
 ## Technical Stack:
 Frontend: Angular + TypeScript  
