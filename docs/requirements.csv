@@ -1,7 +1,7 @@
-﻿id;type;parent;text;priority;iteration
+id;type;parent;text;priority;iteration
 FR-01;FR;;The website must display all eight required sections: Introduction, Education, Subjects, Activities, Projects, Plans, Contact, and Privacy.;high;1
 FR-02;FR;;The website must provide navigation that allows visitors to move between its sections.;high;1
-FR-03;FR;;The website must provide localized versions of its content in Kazakh, English, and Russian using Angular i18n.;high;1
+FR-03;FR;;The website must provide localized versions of its content in Kazakh, English, and Russian using JSON i18n.;high;1
 FR-04;FR;;The website must allow visitors to select a supported language and open the corresponding localized version.;high;1
 FR-05;FR;;The website must display the same set of information and sections across all supported language versions;high;1
 FR-06;FR;;The website must provide clickable links to the owner's projects and external professional profiles;medium;1
