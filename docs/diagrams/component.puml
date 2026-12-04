@@ -1,0 +1,58 @@
+
+@startuml
+skinparam componentStyle rectangle
+left to right direction
+
+package "MyPage Application" {
+
+    package "Presentation Layer" {
+        [App Component] as App
+        [Header Component] as Header
+        [Navigation Component] as Navigation
+        [Footer Component] as Footer
+
+        package "Page Sections" {
+            [Introduction Component] as Intro
+            [Education Component] as Education
+            [Subjects Component] as Subjects
+            [Activities Component] as Activities
+            [Projects Component] as Projects
+            [Plans Component] as Plans
+            [Contact Component] as Contact
+            [Privacy Component] as Privacy
+        }
+    }
+
+    package "Application Logic" {
+        [Language Service] as Language
+        [Content Service] as Content
+    }
+
+    package "Content Layer" {
+        database "JSON Content Files" as JSON
+        folder "Translation Files\n(KK / RU / EN)" as Translations
+    }
+}
+
+App --> Header
+App --> Navigation
+App --> Footer
+
+App --> Intro
+App --> Education
+App --> Subjects
+App --> Activities
+App --> Projects
+App --> Plans
+App --> Contact
+App --> Privacy
+
+Header --> Language
+Navigation --> App
+
+App --> Content
+Content --> JSON
+Content --> Translations
+Language --> Translations
+
+@enduml
