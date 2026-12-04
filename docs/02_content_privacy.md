@@ -1,24 +1,20 @@
 # Content & Privacy
 
 ##  Data Inventory
-
-The application processes the following types of user data:
+The website contains the following types of personal and professional information:
 
 | Data | Description | Purpose |
 |---|---|---|
-| Email address | User's email | Registration and authentication |
-| Username | Unique account identifier | Login and profile identification |
-| Password hash | Hashed user password | Secure authentication |
-| Full name | User's first and last name | Personal identification |
-| Profile picture | Uploaded profile image | Profile presentation |
-| Description | Personal biography | Introducing the user |
-| Occupation | User's occupation | Professional presentation |
-| Education | Educational background | Profile presentation |
-| Social media links | Links to external profiles | Contact and networking |
-| Skills | User's skills | Professional presentation |
-| Achievements | Personal and professional achievements | Profile presentation |
-| Customization settings | Colors, fonts, background, module order | Personal page customization |
-| Session data | Authentication session identifiers | Session management |
+| Full name | Website owner's full name | Personal identification |
+| Profile picture | Website owner's portrait | Personal presentation |
+| Biography | Personal description and background | Introducing the website owner |
+| Occupation | Current academic or professional role | Professional presentation |
+| Education | University, degree, and academic background | Presenting educational qualifications |
+| Skills | Programming languages, technologies, and other skills | Demonstrating technical expertise |
+| Projects | Personal, academic, and professional projects | Showcasing practical experience |
+| Experience | Internships, research, and other professional activities | Presenting professional background |
+| Achievements | Awards, certifications, and other accomplishments | Demonstrating qualifications |
+| Social media links | Links to professional and personal profiles | Contact and networking |
 
 ## Data Classification
 
@@ -26,39 +22,41 @@ Data is classified according to its sensitivity and access permissions.
 
 | Data | Classification | Access |
 |---|---|---|
-| Email address | Private | Account owner / authorized backend processes |
-| Username | Public | Everyone |
-| Password hash | Sensitive | Backend only |
-| Full name | Public | Everyone, if published |
-| Profile picture | Public | Everyone, if published |
-| Description | Public | Everyone, if published |
-| Occupation | Public | Everyone, if published |
-| Education | Public | Everyone, if published |
-| Social media links | Public | Everyone, if published |
-| Skills | Public | Everyone, if published |
-| Achievements | Public | Everyone, if published |
-| Customization settings | Private | Account owner / backend |
-| Session identifiers | Sensitive | Backend only |
+| Full name | Public | Everyone |
+| Profile picture | Public | Everyone |
+| Biography | Public | Everyone |
+| Occupation | Public | Everyone |
+| Education | Public | Everyone |
+| Skills | Public | Everyone |
+| Projects | Public | Everyone |
+| Experience | Public | Everyone |
+| Achievements | Public | Everyone |
+| Social media links | Public | Everyone |
+| Language preferences | Non-sensitive | Website visitor |
 
-Users should be able to control which profile information is displayed on their public pages.
+All personal information included in the website is intended for public presentation. Sensitive personal information and private credentials must not be included in the website content or exposed through its source code.
 
 ## Privacy and Security Risks
 
 | Risk | Description | Impact |
 |---|---|---|
-| Unauthorized account access | An attacker gains access to a user's account. | High |
-| Private data exposure | Private information becomes publicly accessible. | High |
-| Cross-site scripting (XSS) | Malicious scripts are injected into user-generated content. | High |
-| SQL injection | Malicious SQL queries compromise stored data. | High |
-| Session hijacking | An attacker obtains a valid user session. | High |
-| Malicious file uploads | Uploaded files contain malicious content. | Medium |
-| Data loss | User profile information is lost. | High |
-| Unintended information disclosure | Users accidentally publish information they intended to keep private. | Medium |
+| Accidental exposure of personal information | Private or sensitive information is unintentionally included in publicly accessible website content. | High |
+| Cross-site scripting (XSS) | Malicious scripts are introduced through website content or external resources. | High |
+| Unauthorized source code modification | An attacker gains unauthorized access to the project repository or deployment configuration. | High |
+| Malicious file content | Uploaded or included images and other files contain malicious content. | Medium |
+| Third-party service vulnerabilities | External libraries, resources, or services introduce security vulnerabilities. | Medium |
+| Broken external links | Links to external projects or social media profiles become unavailable. | Low |
+| Inconsistent translations | Incorrect or incomplete translations lead to misleading information. | Medium |
+| Website unavailability | Hosting or deployment problems make the website inaccessible. | Medium |
+| Information disclosure through metadata | Sensitive information is unintentionally exposed through page metadata, source files, or publicly accessible resources. | Medium |
 
 ## Privacy Principles
 
-- Only data necessary for the application's functionality should be collected.
-- Users should control the information displayed on their public pages.
-- Private account information must remain inaccessible to public visitors.
-- Public profile pages should not expose authentication credentials or session data.
-- User data should only be processed for its intended purposes.
+- Only information necessary for the website's purpose should be included.
+- The website owner is responsible for determining which personal information is published.
+- Sensitive personal information, private credentials, and confidential data must not be included in publicly accessible website content.
+- All published information must be reviewed before deployment.
+- Personal information must only be used for its intended presentation purposes.
+- External links and third-party resources must be included carefully.
+- The website must not collect unnecessary personal information from visitors.
+- The website must not require visitors to create accounts or provide personal information to access its content.

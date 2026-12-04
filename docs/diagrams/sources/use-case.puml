@@ -1,0 +1,42 @@
+@startuml
+left to right direction
+skinparam linetype ortho
+
+actor "Website Visitor" as Visitor
+
+rectangle "MyPage System" {
+
+    package "Public Page Viewing" {
+        usecase "View Personal Website" as UC_View
+        usecase "View Introduction" as UC_Intro
+        usecase "View Education" as UC_Education
+        usecase "View Subjects" as UC_Subjects
+        usecase "View Activities" as UC_Activities
+        usecase "View Projects" as UC_Projects
+        usecase "View Plans" as UC_Plans
+        usecase "View Contact Information" as UC_Contact
+        usecase "View Privacy Information" as UC_Privacy
+    }
+
+    package "Language Management" {
+        usecase "Select Language" as UC_Language
+        usecase "Display Content in Selected Language" as UC_Display
+    }
+}
+
+Visitor --> UC_View
+Visitor --> UC_Language
+
+UC_View ..> UC_Intro : <<include>>
+UC_View ..> UC_Education : <<include>>
+UC_View ..> UC_Subjects : <<include>>
+UC_View ..> UC_Activities : <<include>>
+UC_View ..> UC_Projects : <<include>>
+UC_View ..> UC_Plans : <<include>>
+UC_View ..> UC_Contact : <<include>>
+UC_View ..> UC_Privacy : <<include>>
+
+UC_View ..> UC_Display : <<include>>
+UC_Language ..> UC_Display : <<extend>>
+
+@enduml
