@@ -1,0 +1,33 @@
+{
+  "ui": {
+    "siteTitle": "MyPage",
+    "pageTitles": { "about": "Мен туралы | MyPage", "education": "Білім | MyPage", "experience": "Тәжірибе | MyPage", "plans": "Жоспарлар | MyPage" },
+    "navigation": { "about": "Мен туралы", "education": "Білім", "experience": "Тәжірибе", "plans": "Жоспарлар" },
+    "navigationLabel": "Негізгі навигация",
+    "languageSwitcherLabel": "Тілді таңдау",
+    "languageNames": { "kk": "KK", "en": "EN", "ru": "RU" },
+    "switchLanguage": { "kk": "Тілді қазақшаға ауыстыру", "en": "Тілді ағылшыншаға ауыстыру", "ru": "Тілді орысшаға ауыстыру" },
+    "loading": "Мазмұн жүктелуде…",
+    "error": "Бет мазмұнын жүктеу мүмкін болмады.",
+    "retry": "Қайталап көру",
+    "privacy": "Құпиялылық",
+    "contact": "Байланыс",
+    "openLink": "Сілтемені ашу"
+  },
+  "pages": {
+    "about": {
+      "intro": { "heading": "Кіріспе", "body": "ҮЛГІ: бұл мәтінді мақұлданған таныстыру мәтінімен ауыстырыңыз.", "image": { "src": "/assets/placeholders/profile.svg", "alt": "Профильге арналған абстрактілі үлгі сурет" } },
+      "contact": { "heading": "Байланыс", "links": [{ "label": "ҮЛГІ: кәсіби профиль", "href": "https://example.com/?placeholder=professional-profile" }, { "label": "ҮЛГІ: жобалар профилі", "href": "https://example.com/?placeholder=contact-link" }] }
+    },
+    "education": {
+      "education": { "heading": "Білім", "entries": [{ "title": "ҮЛГІ: білім туралы жазба", "organization": "ҮЛГІ: оқу орны", "start": "ЖЖЖЖ", "end": "ЖЖЖЖ", "description": "Мақұлданған білім мәліметтерімен ауыстырыңыз." }] },
+      "subjects": { "heading": "Пәндер", "introduction": "ҮЛГІ: оқу бағыттары туралы қысқаша мәтін қосыңыз.", "entries": [{ "title": "ҮЛГІ: пән", "description": "Мақұлданған пән сипаттамасымен ауыстырыңыз." }] }
+    },
+    "experience": {
+      "projects": { "heading": "Жобалар", "introduction": "ҮЛГІ: жобалар туралы қысқаша мәтін қосыңыз.", "entries": [{ "title": "ҮЛГІ: жоба", "description": "Мақұлданған жоба сипаттамасымен ауыстырыңыз.", "image": { "src": "/assets/placeholders/project.svg", "alt": "Жобаға арналған абстрактілі үлгі сурет" }, "links": [{ "label": "ҮЛГІ: жоба сілтемесі", "href": "https://example.com/?placeholder=project" }] }] },
+      "activities": { "heading": "Қызмет", "entries": [{ "title": "ҮЛГІ: қызмет", "description": "Мақұлданған қызмет сипаттамасымен ауыстырыңыз." }] }
+    },
+    "plans": { "heading": "Жоспарлар", "entries": [{ "title": "ҮЛГІ: жоспар", "description": "Мақұлданған жоспар сипаттамасымен ауыстырыңыз." }] }
+  },
+  "privacy": { "heading": "Құпиялылық", "body": "ҮЛГІ: мақұлданған жария құпиялылық ақпаратымен ауыстырыңыз." }
+}

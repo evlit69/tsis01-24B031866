@@ -1,0 +1,33 @@
+{
+  "ui": {
+    "siteTitle": "MyPage",
+    "pageTitles": { "about": "Обо мне | MyPage", "education": "Образование | MyPage", "experience": "Опыт | MyPage", "plans": "Планы | MyPage" },
+    "navigation": { "about": "Обо мне", "education": "Образование", "experience": "Опыт", "plans": "Планы" },
+    "navigationLabel": "Основная навигация",
+    "languageSwitcherLabel": "Выбрать язык",
+    "languageNames": { "kk": "KK", "en": "EN", "ru": "RU" },
+    "switchLanguage": { "kk": "Переключить язык на казахский", "en": "Переключить язык на английский", "ru": "Переключить язык на русский" },
+    "loading": "Загрузка содержимого…",
+    "error": "Не удалось загрузить содержимое страницы.",
+    "retry": "Повторить",
+    "privacy": "Конфиденциальность",
+    "contact": "Контакты",
+    "openLink": "Открыть ссылку"
+  },
+  "pages": {
+    "about": {
+      "intro": { "heading": "Введение", "body": "ЗАПОЛНИТЕЛЬ: замените этот текст утверждённым описанием.", "image": { "src": "/assets/placeholders/profile.svg", "alt": "Абстрактное изображение-заполнитель профиля" } },
+      "contact": { "heading": "Контакты", "links": [{ "label": "ЗАПОЛНИТЕЛЬ: профессиональный профиль", "href": "https://example.com/?placeholder=professional-profile" }, { "label": "ЗАПОЛНИТЕЛЬ: профиль проектов", "href": "https://example.com/?placeholder=contact-link" }] }
+    },
+    "education": {
+      "education": { "heading": "Образование", "entries": [{ "title": "ЗАПОЛНИТЕЛЬ: запись об образовании", "organization": "ЗАПОЛНИТЕЛЬ: учебное заведение", "start": "ГГГГ", "end": "ГГГГ", "description": "Замените утверждённой информацией об образовании." }] },
+      "subjects": { "heading": "Предметы", "introduction": "ЗАПОЛНИТЕЛЬ: добавьте краткое описание учебных областей.", "entries": [{ "title": "ЗАПОЛНИТЕЛЬ: предмет", "description": "Замените утверждённым описанием предмета." }] }
+    },
+    "experience": {
+      "projects": { "heading": "Проекты", "introduction": "ЗАПОЛНИТЕЛЬ: добавьте краткое описание проектов.", "entries": [{ "title": "ЗАПОЛНИТЕЛЬ: проект", "description": "Замените утверждённым описанием проекта.", "image": { "src": "/assets/placeholders/project.svg", "alt": "Абстрактное изображение-заполнитель проекта" }, "links": [{ "label": "ЗАПОЛНИТЕЛЬ: ссылка на проект", "href": "https://example.com/?placeholder=project" }] }] },
+      "activities": { "heading": "Деятельность", "entries": [{ "title": "ЗАПОЛНИТЕЛЬ: деятельность", "description": "Замените утверждённым описанием деятельности." }] }
+    },
+    "plans": { "heading": "Планы", "entries": [{ "title": "ЗАПОЛНИТЕЛЬ: план", "description": "Замените утверждённым описанием плана." }] }
+  },
+  "privacy": { "heading": "Конфиденциальность", "body": "ЗАПОЛНИТЕЛЬ: замените утверждённой публичной информацией о конфиденциальности." }
+}

@@ -1,0 +1,29 @@
+{
+  "kk": {
+    "navigation": { "about": "Мен туралы", "education": "Білім", "experience": "Тәжірибе", "plans": "Жоспарлар" },
+    "navigationLabel": "Негізгі навигация",
+    "languageSwitcherLabel": "Тілді таңдау",
+    "switchLanguage": { "kk": "Тілді қазақшаға ауыстыру", "en": "Тілді ағылшыншаға ауыстыру", "ru": "Тілді орысшаға ауыстыру" },
+    "loading": "Мазмұн жүктелуде…",
+    "error": "Бет мазмұнын жүктеу мүмкін болмады.",
+    "retry": "Қайталап көру"
+  },
+  "en": {
+    "navigation": { "about": "About Me", "education": "Education", "experience": "Experience", "plans": "Plans" },
+    "navigationLabel": "Main navigation",
+    "languageSwitcherLabel": "Select language",
+    "switchLanguage": { "kk": "Switch language to Kazakh", "en": "Switch language to English", "ru": "Switch language to Russian" },
+    "loading": "Loading page content…",
+    "error": "Page content could not be loaded.",
+    "retry": "Try again"
+  },
+  "ru": {
+    "navigation": { "about": "Обо мне", "education": "Образование", "experience": "Опыт", "plans": "Планы" },
+    "navigationLabel": "Основная навигация",
+    "languageSwitcherLabel": "Выбрать язык",
+    "switchLanguage": { "kk": "Переключить язык на казахский", "en": "Переключить язык на английский", "ru": "Переключить язык на русский" },
+    "loading": "Загрузка содержимого страницы…",
+    "error": "Не удалось загрузить содержимое страницы.",
+    "retry": "Повторить"
+  }
+}

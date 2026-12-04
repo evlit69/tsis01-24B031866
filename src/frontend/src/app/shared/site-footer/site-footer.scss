@@ -1,0 +1,27 @@
+.site-footer {
+  background: #565656;
+  color: #fff;
+  margin-top: 4rem;
+  padding: 1.25rem clamp(1rem, 4vw, 3rem);
+}
+
+.site-footer h2 {
+  font-size: 1rem;
+  margin: 0 0 0.5rem;
+}
+
+.privacy-link {
+  color: #fff;
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  text-underline-offset: 0.2em;
+}
+
+.privacy-link:focus-visible {
+  outline: 3px solid #ffdf6e;
+  outline-offset: 3px;
+}
+
+.site-footer p {
+  margin: 0;
+}
