@@ -1,16 +1,12 @@
 # MyPage | *Software Engineering Individual Project*
 
-A web application that allows users to create, customize, and publicly share their personal pages. 
+I'll add later  
 
 ## Features:
-- User registration and login
-- Create and customize a personal page
-- Share your personal page publicly
+I'll add later
 
 ## Technical Stack:
-- Frontend:
-- Backend:
-- Database:
+I'll add later
 
 ## Project Structure:
 I'll add later
