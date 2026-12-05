@@ -1,3 +1,4 @@
+
 :host {
   color: #202020;
   display: flex;
@@ -6,13 +7,40 @@
   min-height: 100vh;
 }
 
-.page-main {
+/* Main two-column layout */
+.page-layout {
+  display: grid;
+  grid-template-columns: minmax(16rem, 32%) minmax(0, 1fr);
+  align-content: start;
   flex: 1 0 auto;
-  margin-left: auto;
-  margin-right: 0;
   width: 100%;
-  max-width: 1000px;
-  padding: 1rem clamp(1rem, 4vw, 3rem);
+}
+
+/* Navigation occupies the full row */
+app-section-navigation {
+  grid-column: 1 / -1;
+}
+
+/* Page content stays in the right column */
+.page-main {
+  grid-column: 2;
+  min-width: 0;
   width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0.5rem clamp(1rem, 4vw, 3rem);
   box-sizing: border-box;
+}
+
+/* Mobile layout */
+@media (max-width: 1000px) {
+  .page-layout {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .page-main {
+    width: 100%;
+    padding: 2rem 1rem;
+  }
 }

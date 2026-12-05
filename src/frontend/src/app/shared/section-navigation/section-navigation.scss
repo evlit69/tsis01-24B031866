@@ -1,36 +1,43 @@
+
 :host {
   display: block;
+  position: relative;
+  z-index: 2;
 }
 
+/* Navigation layout */
 .main-navigation {
-  /* Navigation layout */
   display: grid;
-  grid-template-columns: auto 1fr;
-  align-items: center;
-  gap: 1rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+  gap: 0.75rem;
 
-  width: 100%;
-  padding: 1rem clamp(1rem, 4vw, 3rem);
+  width: 65%;
+  margin-left: 35%;
+  padding: 1rem clamp(1rem, 4vw, 3rem) 0 0;
+
   box-sizing: border-box;
-  /* Background */
   background: transparent;
 }
 
 /* Profile image */
 .navigation-avatar {
-  /* Easy image size adjustment */
-  --avatar-size: 20rem;
+  --avatar-size: 22rem;
+  --avatar-offset-y: -10.5rem;
+  --avatar-offset-x: 2rem;
+
+  position: absolute;
 
   width: var(--avatar-size);
   height: var(--avatar-size);
 
+  left: calc(clamp(1rem, 4vw, 3rem) + var(--avatar-offset-x));
+  top: var(--avatar-offset-y);
+
+  box-sizing: border-box;
+  border: 1rem solid #fff;
   border-radius: 50%;
   object-fit: cover;
-
-  /* Adjust image position */
-  transform: translateY(0);
-
-  justify-self: start;
 }
 
 /* Navigation links */
@@ -39,7 +46,8 @@
   align-items: center;
   justify-content: center;
 
-  min-height: 2.75rem;
+  min-width: 0;
+  min-height: 3.5rem;
   padding: 0.5rem;
 
   background: #e1e1e1;
@@ -49,17 +57,8 @@
   text-align: center;
   text-decoration: none;
 
-  border-radius: 0.25rem;
+  border-radius: 0;
   transition: background-color 0.2s ease, color 0.2s ease;
-}
-
-/* Links layout */
-.main-navigation {
-  grid-template-columns: auto 1fr;
-}
-
-.main-navigation a {
-  min-width: 0;
 }
 
 /* Active page */
@@ -79,21 +78,23 @@
   outline-offset: 2px;
 }
 
-/* Desktop navigation links */
-@media (min-width: 521px) {
-  .main-navigation {
-    grid-template-columns: auto repeat(4, minmax(0, 1fr));
-  }
-}
-
 /* Mobile */
-@media (max-width: 520px) {
+@media (max-width: 1000px) {
   .main-navigation {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    margin: 0;
+    padding: 1rem;
   }
 
   .navigation-avatar {
+    position: static;
     grid-column: 1 / -1;
     justify-self: center;
+
+    --avatar-size: clamp(10rem, 40vw, 15rem);
+
+    margin-bottom: 1rem;
+    border-width: 0.5rem;
   }
 }

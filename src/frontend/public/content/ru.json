@@ -16,7 +16,6 @@
   },
   "pages": {
     "about": {
-    "about": {
       "image": {
         "src": "/assets/placeholders/profile.svg",
         "alt": "Profile"
