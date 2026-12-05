@@ -2,27 +2,17 @@
   background: #2b2b2b;
   color: #fff;
   flex-shrink: 0;
-  padding: 1.25rem clamp(1rem, 4vw, 3rem);
+  padding: 1.25rem clamp(0rem, 1vw, 3rem);
 }
 
 .site-footer h2 {
-  font-size: 1rem;
+  font-size: 0.7rem;
   margin: 0 0 0.5rem;
 }
 
-.privacy-link {
-  color: #fff;
-  display: inline-block;
-  margin-bottom: 0.75rem;
-  text-underline-offset: 0.2em;
-}
-
-.privacy-link:focus-visible {
-  outline: 3px solid #ffdf6e;
-  outline-offset: 3px;
-}
 
 .site-footer p {
   margin: 0;
+  font-size: 0.7rem;
 }
 

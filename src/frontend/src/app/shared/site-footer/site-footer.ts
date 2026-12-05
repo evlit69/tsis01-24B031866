@@ -9,7 +9,6 @@ import { ContentService } from '../../core/services/content.service';
       @let state = contentState();
       <section id="privacy" data-section="privacy" aria-labelledby="privacy-heading">
         @if (state.status === 'loaded') {
-          <a class="privacy-link" href="#privacy">{{ state.content.ui.privacy }}</a>
           <h2 id="privacy-heading">{{ state.content.privacy.heading }}</h2>
           <p>{{ state.content.privacy.body }}</p>
         }
