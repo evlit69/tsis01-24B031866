@@ -1,6 +1,6 @@
 {
   "ui": {
-    "siteTitle": "MyPage",
+    "siteTitle": "EvLit",
     "pageTitles": { "about": "Мен туралы | MyPage", "education": "Білім | MyPage", "experience": "Тәжірибе | MyPage", "plans": "Жоспарлар | MyPage" },
     "navigation": { "about": "Мен туралы", "education": "Білім", "experience": "Тәжірибе", "plans": "Жоспарлар" },
     "navigationLabel": "Негізгі навигация",
@@ -17,15 +17,86 @@
   "pages": {
     "about": {
       "image": {
-        "src": "/assets/placeholders/profile.svg",
+        "src": "/assets/images/about-page/profile.jpg",
         "alt": "Profile"
       },
-      "intro": { "heading": "Кіріспе", "body": "ҮЛГІ: бұл мәтінді мақұлданған таныстыру мәтінімен ауыстырыңыз."},
-      "contact": { "heading": "Байланыс", "links": [{ "label": "ҮЛГІ: кәсіби профиль", "href": "https://example.com/?placeholder=professional-profile" }, { "label": "ҮЛГІ: жобалар профилі", "href": "https://example.com/?placeholder=contact-link" }] }
+      "intro": {
+        "heading": "Кіріспе",
+        "body": "Сәлем! Менің атым — Ева Литвинова, мен 21 жастамын. Қазір бағдарламалық қамтамасыз ету инженері мамандығы бойынша үшінші курста оқимын.\n\nМен бағдарламалауға, компьютерлік технологияларға, математикаға, күрделі мәселелер мен қарапайым шешімдерге қызығамын. Мен 01.01 күні дүниеге келдім, сондықтан қызығушылықтарым алғашқы күннен-ақ айқындалған деп ойлаймын :)\n\nМен өзімді жауапкершілігі мол әрі бастамашыл адаммын деп санаймын. Топтық жұмыста көшбасшылық рөлді атқарғанды, жауапкершілікті өз мойныма алғанды және команданың ортақ мақсатқа жетуіне көмектескенді ұнатамын. Қиын шешімдерден, кедергілерден немесе күтпеген мәселелерден қорықпаймын, өйткені оларды кез келген даму үдерісінің табиғи бөлігі деп қабылдаймын.\n\nМен ең оңай жолды таңдауға ұмтылмаймын. Керісінше, үйреншікті шекараларымнан шығып, алдыма күрделі мақсаттар қойып, өз мүмкіндіктерімді сынағанды ұнатамын. Қиындықтарды жеңу, қателіктерден сабақ алу және үнемі өз-өзіңмен жұмыс істеу адамды жақсы жаққа өзгертеді деп сенемін.\n\nСондай-ақ, жеткілікті күш-жігер жұмсап, шыдамдылық танытып, жарты жолда тоқтамаса, кез келген адам тіпті ең күрделі нәрселерді де меңгере алады деп сенемін.",
+        "interests": {
+          "heading": "Қызығушылықтарым",
+          "entries": [
+            {
+              "title": "Қуыршақтар жинау",
+              "description": "Мен ұсақ-түйек бөлшектерден қуаныш табамын. Күнделікті өмірде онсыз да жағымсыз әрі көзге түсе бермейтін нәрселер жеткілікті. Сондықтан қуыршақтарым көңіл күйімді көтеріп, көз қуантады.",
+              "image": {
+                "src": "/assets/images/about-page/dolls.jpg",
+                "alt": "Қуыршақтар жинау"
+              }
+            },
+            {
+              "title": "Сән және стиль",
+              "description": "Маған жарқын образдар, ерекше түстер мен тосын үйлесімдер ұнайды. Өмір күн сайын бірқалыпты көріну үшін тым қысқа. Сондықтан өзімді сыртқы келбетім арқылы көрсетуден ұялмаймын және көзге түсетін киімдерді ұнатамын.",
+              "image": {
+                "src": "/assets/images/about-page/fashion.jpg",
+                "alt": "Сән және стиль"
+              }
+            },
+            {
+              "title": "Қорқынышты жанр",
+              "description": "Мен адреналинді арттыратын дүниелердің үлкен жанкүйерімін. Қорқынышты фильмдерді көргенді ұнатамын және хоррор жанрындағы ойындарды ерекше жақсы көремін. Бұл жанрдың эстетикасы, ұсақ-түйекке дейінгі мұқияттылығы мен зорлық-зомбылық элементтері маған қызық.",
+              "image": {
+                "src": "/assets/images/about-page/horrors.jpg",
+                "alt": "Қорқынышты жанр"
+              }
+            },
+            {
+              "title": "\"Love is\" caғызы",
+              "description": "Мен \"Love Is...\" сағызының ішіндегі шағын суретті қағаздарын жинаймын. Коллекциямда 100-ден астам қағаз бар. Бұл — менің кішкентай әрі сәл оғаш хоббиім :)",
+              "image": {
+                "src": "/assets/images/about-page/love-is.jpg",
+                "alt": "Сағаз"
+              }
+            }
+          ]
+        }
+      },
+      "contact": { "heading": "Байланыс",
+        "links": [{
+            "label": "Telegram",
+            "href": "https://t.me/evlit69",
+            "icon": {
+              "src": "/assets/images/social/telegram.svg",
+              "alt": "Telegram"
+            }
+          }, {
+            "label": "LinkedIn",
+              "href": "https://www.linkedin.com/in/evlit/",
+              "icon": {
+                "src": "/assets/images/social/linkedin.png",
+                "alt": "Linkedin"
+              }
+          }, {
+            "label": "GitHub",
+            "href": "https://github.com/evlit69/",
+            "icon": {
+              "src": "/assets/images/social/github.svg",
+              "alt": "GitHub"
+            }
+          }, {
+            "label": "Mail",
+            "href": "mailto:y_litvinova@kbtu.kz",
+            "icon": {
+              "src": "/assets/images/social/mail.svg",
+              "alt": "Mail"
+            }
+          }
+          ]
+        }
     },
     "education": {
       "image": {
-        "src": "/assets/placeholders/education.svg",
+        "src": "/assets/images/education.svg",
         "alt": "Education page image"
       },
       "education": { "heading": "Білім", "entries": [{ "title": "ҮЛГІ: білім туралы жазба", "organization": "ҮЛГІ: оқу орны", "start": "ЖЖЖЖ", "end": "ЖЖЖЖ", "description": "Мақұлданған білім мәліметтерімен ауыстырыңыз." }] },
@@ -33,7 +104,7 @@
     },
     "experience": {
         "image": {
-        "src": "/assets/placeholders/experience.svg",
+        "src": "/assets/images/experience.svg",
         "alt": "Experience page image"
       },
       "projects": { "heading": "Жобалар", "introduction": "ҮЛГІ: жобалар туралы қысқаша мәтін қосыңыз.", "entries": [{ "title": "ҮЛГІ: жоба", "description": "Мақұлданған жоба сипаттамасымен ауыстырыңыз.", "image": { "src": "/assets/placeholders/project.svg", "alt": "Жобаға арналған абстрактілі үлгі сурет" }, "links": [{ "label": "ҮЛГІ: жоба сілтемесі", "href": "https://example.com/?placeholder=project" }] }] },
@@ -41,7 +112,7 @@
     },
     "plans": {
         "image": {
-        "src": "/assets/placeholders/plans.svg",
+        "src": "/assets/images/plans.svg",
         "alt": "Plans page image"
       },
       "heading": "Жоспарлар", "entries": [{ "title": "ҮЛГІ: жоспар", "description": "Мақұлданған жоспар сипаттамасымен ауыстырыңыз." }] }

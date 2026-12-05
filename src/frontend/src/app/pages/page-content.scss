@@ -2,7 +2,7 @@
 
 .content-section { margin: 2rem 0 3rem; min-width: 0; }
 .content-section h1, .content-section h2, .text-entry h3, .project-card h2 { color: #171717; line-height: 1.2; }
-.content-section p, .text-entry p, .project-card p { line-height: 1.65; overflow-wrap: anywhere; }
+.content-section p, .text-entry p, .project-card p { line-height: 1.4; overflow-wrap: anywhere; }
 .about-layout { display: block; }
 .link-list { display: flex; flex-wrap: wrap; gap: 0.75rem; list-style: none; margin: 1rem 0 0; padding: 0; }
 a { color: #064f85; overflow-wrap: anywhere; text-underline-offset: 0.2em; }
@@ -21,4 +21,98 @@ button { cursor: pointer; font: inherit; min-height: 2.75rem; }
 @media (max-width: 1000px) {
   .about-layout { grid-template-columns: minmax(0, 1fr); }
   .project-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+.content-section p {white-space: pre-line;}
+
+.interest-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+@media (max-width: 600px) {
+  .interest-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+.interest-item {
+  min-width: 0;
+  overflow: visible;
+  background: #fff;
+}
+
+.interest-image {
+  display: block;
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  transition: box-shadow 0.2s ease;
+
+    &:hover {
+    box-shadow: 0px 6px 40px rgb(0 0 0 / 30%);
+  }
+}
+
+.interest-content {
+  padding: 1.25rem;
+
+  h3 {
+    margin: 0 0 0.75rem;
+    color: #202020;
+    line-height: 1.3;
+  }
+
+  p {
+    margin: 0;
+    color: #555;
+    line-height: 1.6;
+    white-space: normal;
+  }
+}
+
+.content-section h2 {
+  margin-bottom: 0.5rem;
+}
+
+.interest-list {
+  margin-top: 0;
+}
+
+.link-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: inherit;
+  text-decoration: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+
+  &:hover {
+    opacity: 0.7;
+    transform: translateY(-2px);
+  }
+
+  &:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+    border-radius: 3px;
+  }
+}
+
+.social-icon {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  flex-shrink: 0;
 }

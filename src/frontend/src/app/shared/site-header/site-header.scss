@@ -1,11 +1,14 @@
-
 .site-header {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: start;
   gap: 2rem;
 
-  background: #565656;
+  background-image: url('/assets/images/banner.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
   color: #fff;
   min-height: 18rem;
   padding: 2rem clamp(1rem, 4vw, 3rem);
@@ -23,7 +26,7 @@
 
   white-space: nowrap;
   margin-left: clamp(18rem, 32vw, 30rem);
-  margin-top: 9rem;
+  margin-top: 10rem;
 }
 
 .language-switcher {
@@ -33,7 +36,7 @@
 }
 
 .language-switcher button {
-  background: #dedede;
+  background: #e3b6be;
   border: 2px solid transparent;
   color: #171717;
   cursor: pointer;
@@ -41,11 +44,16 @@
   font-weight: 700;
   min-height: 2.75rem;
   min-width: 2.75rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .language-switcher button[aria-pressed='true'] {
-  background: #fff;
-  border-color: #a9d5ff;
+  background: #2b2b2b;
+  color: white;
+}
+
+.language-switcher button:hover{
+  background: #916e75;
 }
 
 .language-switcher button:focus-visible,

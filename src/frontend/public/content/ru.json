@@ -1,6 +1,6 @@
 {
   "ui": {
-    "siteTitle": "MyPage",
+    "siteTitle": "EvLit",
     "pageTitles": { "about": "Обо мне | MyPage", "education": "Образование | MyPage", "experience": "Опыт | MyPage", "plans": "Планы | MyPage" },
     "navigation": { "about": "Обо мне", "education": "Образование", "experience": "Опыт", "plans": "Планы" },
     "navigationLabel": "Основная навигация",
@@ -17,15 +17,85 @@
   "pages": {
     "about": {
       "image": {
-        "src": "/assets/placeholders/profile.svg",
+        "src": "/assets/images/about-page/profile.jpg",
         "alt": "Profile"
       },
-      "intro": { "heading": "Введение", "body": "ЗАПОЛНИТЕЛЬ: замените этот текст утверждённым описанием."},
-      "contact": { "heading": "Контакты", "links": [{ "label": "ЗАПОЛНИТЕЛЬ: профессиональный профиль", "href": "https://example.com/?placeholder=professional-profile" }, { "label": "ЗАПОЛНИТЕЛЬ: профиль проектов", "href": "https://example.com/?placeholder=contact-link" }] }
+      "intro": {
+        "heading": "Введение",
+        "body": "Привет! Меня зовут Литвинова Ева. Мне 21 год. Я учусь на третьем курсе на инженера-программиста.\n\nМне нравится программирование, компьютерные технологии, математика, тяжелые проблемы и легкие решения. Я родилась 01.01 и считаю, что мои увлечения были определены с первого дня :)\n\n Я считаю себя ответственным и инициативным человеком. В командной работе мне нравится занимать лидерскую позицию, брать на себя ответственность и помогать команде двигаться к общей цели. Я не боюсь сложных решений, трудностей и неожиданных проблем, поскольку воспринимаю их как естественную часть любого развития.\n\nЯ не стремлюсь искать самый лёгкий путь. Наоборот, мне интересно выходить за пределы привычного, ставить перед собой непростые задачи и проверять собственные возможности. Я верю, что именно через преодоление трудностей, ошибки и постоянную работу над собой человек становится лучше.\n\nЯ также убеждена, что каждый способен освоить даже самые сложные вещи, если приложит достаточно усилий, проявит терпение и не остановится на полпути.",
+        "interests": {
+          "heading": "Мои интересы",
+          "entries": [
+            {
+              "title": "Коллекционирование кукол",
+              "description": "Я нахожу удовольствие в мелких деталях. В нашей жизни достаточно неприятного и неприметного, поэтому мои куклы поднимают мне настроение и радуют глаз.",
+              "image": {
+                "src": "/assets/images/about-page/dolls.jpg",
+                "alt": "Коллекционирование кукол"
+              }
+            },
+            {
+              "title": "Мода и стиль",
+              "description": "Мне нравятся яркие образы, необычные цвета и сочетания. Жизнь слишком коротка, чтобы проводить свои дни обыденно. Поэтому я не стесняюсь самовыражаться и люблю яркую одежду.",
+              "image": {
+                "src": "/assets/images/about-page/fashion.jpg",
+                "alt": "Fashion"
+              }
+            },
+            {
+              "title": "Хорроры",
+              "description": "Я большая фанатка всего, что испытывает мои нервы. Я люблю смотреть ужастики и обожаю жанр хоррор-игр. Мне нравится эстетика, внимание к деталям и насилие.",
+              "image": {
+                "src": "/assets/images/about-page/horrors.jpg",
+                "alt": "Хорроры"
+              }
+            },
+            {
+              "title": "Жвачка \"Love is\" ",
+              "description": "Я собираю вкладыши из жвачек \"Love is\". В моей коллекции больше 100 вкладышей. Это мое глупое маленькое хобби :)",
+              "image": {
+                "src": "/assets/images/about-page/love-is.jpg",
+                "alt": "Жвачка"
+              }
+            }
+          ]
+        }
+      },
+      "contact": { "heading": "Контакты",
+        "links": [{
+            "label": "Telegram",
+            "href": "https://t.me/evlit69",
+            "icon": {
+              "src": "/assets/images/social/telegram.svg",
+              "alt": "Telegram"
+            }
+          }, {
+            "label": "LinkedIn",
+              "href": "https://www.linkedin.com/in/evlit/",
+              "icon": {
+                "src": "/assets/images/social/linkedin.png",
+                "alt": "Linkedin"
+              }
+          }, {
+            "label": "GitHub",
+            "href": "https://github.com/evlit69/",
+            "icon": {
+              "src": "/assets/images/social/github.svg",
+              "alt": "GitHub"
+            }
+          }, {
+            "label": "Mail",
+            "href": "mailto:y_litvinova@kbtu.kz",
+            "icon": {
+              "src": "/assets/images/social/mail.svg",
+              "alt": "Mail"
+            }
+          }]
+      }
     },
     "education": {
       "image": {
-        "src": "/assets/placeholders/education.svg",
+        "src": "/assets/images/education.svg",
         "alt": "Education page image"
       },
       "education": { "heading": "Образование", "entries": [{ "title": "ЗАПОЛНИТЕЛЬ: запись об образовании", "organization": "ЗАПОЛНИТЕЛЬ: учебное заведение", "start": "ГГГГ", "end": "ГГГГ", "description": "Замените утверждённой информацией об образовании." }] },
@@ -33,7 +103,7 @@
     },
     "experience": {
         "image": {
-        "src": "/assets/placeholders/experience.svg",
+        "src": "/assets/images/experience.svg",
         "alt": "Experience page image"
       },
       "projects": { "heading": "Проекты", "introduction": "ЗАПОЛНИТЕЛЬ: добавьте краткое описание проектов.", "entries": [{ "title": "ЗАПОЛНИТЕЛЬ: проект", "description": "Замените утверждённым описанием проекта.", "image": { "src": "/assets/placeholders/project.svg", "alt": "Абстрактное изображение-заполнитель проекта" }, "links": [{ "label": "ЗАПОЛНИТЕЛЬ: ссылка на проект", "href": "https://example.com/?placeholder=project" }] }] },
@@ -41,7 +111,7 @@
     },
     "plans": {
         "image": {
-        "src": "/assets/placeholders/plans.svg",
+        "src": "/assets/images/plans.svg",
         "alt": "Plans page image"
       },
       "heading": "Планы", "entries": [{ "title": "ЗАПОЛНИТЕЛЬ: план", "description": "Замените утверждённым описанием плана." }] }

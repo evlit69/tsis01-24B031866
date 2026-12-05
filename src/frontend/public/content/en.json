@@ -1,6 +1,6 @@
 {
   "ui": {
-    "siteTitle": "MyPage",
+    "siteTitle": "EvLit",
     "pageTitles": { "about": "About Me | MyPage", "education": "Education | MyPage", "experience": "Experience | MyPage", "plans": "Plans | MyPage" },
     "navigation": { "about": "About Me", "education": "Education", "experience": "Experience", "plans": "Plans" },
     "navigationLabel": "Main navigation",
@@ -17,15 +17,87 @@
   "pages": {
     "about": {
       "image": {
-        "src": "/assets/placeholders/profile.svg",
+        "src": "/assets/images/about-page/profile.jpg",
         "alt": "Profile"
       },
-      "intro": { "heading": "Introduction", "body": "PLACEHOLDER: Replace this text with an approved introduction." },
-      "contact": { "heading": "Contact", "links": [{ "label": "PLACEHOLDER professional profile", "href": "https://example.com/?placeholder=professional-profile" }, { "label": "PLACEHOLDER project profile", "href": "https://example.com/?placeholder=contact-link" }] }
+      "intro": {
+        "heading": "Introduction",
+        "body": "Hello! My name is Eva Litvinova, and I am 21 years old. I am a third-year Software Engineering student.\n\nI am passionate about programming, computer technology, mathematics, complex problems, and simple solutions. I was born on 01.01, and I like to think that my interests were determined from day one :)\n\nI consider myself a responsible and proactive person. In teamwork, I enjoy taking on a leadership role, assuming responsibility, and helping the team move towards a common goal. I am not afraid of difficult decisions, challenges, or unexpected problems, as I see them as a natural part of any development process.\n\nI do not aim to take the easiest path. On the contrary, I enjoy stepping outside my comfort zone, setting challenging goals, and testing my own abilities. I believe that overcoming difficulties, learning from mistakes, and continuously working on oneself are what make a person better.\n\nI am also convinced that anyone can master even the most challenging subjects if they put in enough effort, demonstrate patience, and refuse to give up halfway.",
+        "interests": {
+          "heading": "My interests",
+          "entries": [
+            {
+              "title": "Doll Collecting",
+              "description": "I find joy in the little details. There is already enough unpleasantness and dullness in everyday life, so my dolls brighten my mood and bring joy to my eyes.",
+              "image": {
+                "src": "/assets/images/about-page/dolls.jpg",
+                "alt": "Doll Collecting"
+              }
+            },
+            {
+              "title": "Fashion and Style",
+              "description": "I love bold outfits, unusual colors, and unexpected combinations. Life is too short to spend every day looking ordinary. That's why I am not afraid to express myself through my appearance, and I love wearing colorful clothes.",
+              "image": {
+                "src": "/assets/images/about-page/fashion.jpg",
+                "alt": "Fashion and Style"
+              }
+            },
+            {
+              "title": "Horrors",
+              "description": "I am a huge fan of anything that gets my adrenaline pumping. I love watching horror movies and absolutely adore horror games. I enjoy the aesthetics, attention to detail, and violence.",
+              "image": {
+                "src": "/assets/images/about-page/horrors.jpg",
+                "alt": "Horrors"
+              }
+            },
+            {
+              "title": " \"Love is\" Bubble Gum",
+              "description": "I collect the little comic strips found inside Love Is... bubble gum wrappers. My collection contains over 100 of them. It's my silly little hobby :)",
+              "image": {
+                "src": "/assets/images/about-page/love-is.jpg",
+                "alt": "Bubble Gum"
+              }
+            }
+          ]
+        }
+      },
+      "contact": {
+        "heading": "Contact Me",
+          "links": [{
+            "label": "Telegram",
+            "href": "https://t.me/evlit69",
+            "icon": {
+              "src": "/assets/images/social/telegram.svg",
+              "alt": "Telegram"
+            }
+          }, {
+            "label": "LinkedIn",
+              "href": "https://www.linkedin.com/in/evlit/",
+              "icon": {
+                "src": "/assets/images/social/linkedin.png",
+                "alt": "Linkedin"
+              }
+          }, {
+            "label": "GitHub",
+            "href": "https://github.com/evlit69/",
+            "icon": {
+              "src": "/assets/images/social/github.svg",
+              "alt": "GitHub"
+            }
+          }, {
+            "label": "Mail",
+            "href": "mailto:y_litvinova@kbtu.kz",
+            "icon": {
+              "src": "/assets/images/social/mail.svg",
+              "alt": "Mail"
+            }
+          }
+          ]
+      }
     },
     "education": {
       "image": {
-        "src": "/assets/placeholders/education.svg",
+        "src": "/assets/images/education.svg",
         "alt": "Education page image"
       },
       "education": { "heading": "Education", "entries": [{ "title": "PLACEHOLDER education entry", "organization": "PLACEHOLDER institution", "start": "YYYY", "end": "YYYY", "description": "Replace with approved education details." }] },
@@ -33,7 +105,7 @@
     },
     "experience": {
         "image": {
-        "src": "/assets/placeholders/experience.svg",
+        "src": "/assets/images/experience.svg",
         "alt": "Experience page image"
       },
       "projects": { "heading": "Projects", "introduction": "PLACEHOLDER: Add a short projects introduction.", "entries": [{ "title": "PLACEHOLDER project", "description": "Replace with an approved project description.", "image": { "src": "/assets/placeholders/project.svg", "alt": "Abstract project image placeholder" }, "links": [{ "label": "PLACEHOLDER project link", "href": "https://example.com/?placeholder=project" }] }] },
@@ -41,7 +113,7 @@
     },
     "plans": {
         "image": {
-        "src": "/assets/placeholders/plans.svg",
+        "src": "/assets/images/plans.svg",
         "alt": "Plans page image"
       },
       "heading": "Plans", "entries": [{ "title": "PLACEHOLDER plan", "description": "Replace with an approved plan description." }] }

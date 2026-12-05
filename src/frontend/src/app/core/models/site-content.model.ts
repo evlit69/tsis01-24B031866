@@ -21,7 +21,7 @@ export interface SiteContent {
   pages: {
     about: {
       image: ImageContent;
-      intro: { heading: string; body: string };
+      intro: { heading: string; body: string, interests: InterestsContent; };
       contact: { heading: string; links: LinkContent[] };
     };
     education: {
@@ -56,6 +56,7 @@ export interface ImageContent {
 export interface LinkContent {
   label: string;
   href: string;
+  icon: ImageContent
 }
 
 export interface EducationEntry {
@@ -69,6 +70,17 @@ export interface EducationEntry {
 export interface TextEntry {
   title: string;
   description: string;
+}
+
+export interface InterestEntry {
+  title: string;
+  image: ImageContent;
+  description: string;
+}
+
+export interface InterestsContent {
+  heading: string;
+  entries: InterestEntry[];
 }
 
 export interface ProjectEntry extends TextEntry {

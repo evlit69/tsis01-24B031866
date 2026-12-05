@@ -1,4 +1,3 @@
-
 import { Component, inject } from '@angular/core';
 import { ContentService } from '../../core/services/content.service';
 
@@ -19,6 +18,26 @@ import { ContentService } from '../../core/services/content.service';
             {{ state.content.pages.about.intro.heading }}
           </h1>
           <p>{{ state.content.pages.about.intro.body }}</p>
+
+          <h2 id="interest-heading">
+            {{ state.content.pages.about.intro.interests.heading }}
+          </h2>
+          <div class="interest-list">
+            @for (
+              interest of state.content.pages.about.intro.interests.entries;
+              track interest.title
+            ) {
+              <article class="interest-item">
+                <h3>{{ interest.title }}</h3>
+                <img
+                  class="interest-image"
+                  [src]="interest.image.src"
+                  [alt]="interest.image.alt"
+                />
+                <p>{{ interest.description }}</p>
+              </article>
+            }
+          </div>
         </section>
 
         <section
@@ -37,10 +56,18 @@ import { ContentService } from '../../core/services/content.service';
             ) {
               <li>
                 <a
+                  class="social-link"
                   [href]="link.href"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >{{ link.label }}</a>
+                  [attr.aria-label]="link.label"
+                  [attr.target]="link.href.startsWith('mailto:') ? null : '_blank'"
+                  [attr.rel]="link.href.startsWith('mailto:') ? null : 'noopener noreferrer'"
+                >
+                  <img
+                    class="social-icon"
+                    [src]="link.icon.src"
+                    [alt]="link.icon.alt"
+                  />
+                </a>
               </li>
             }
           </ul>
