@@ -1,44 +1,99 @@
-//.main-navigation {
-//  display: grid;
-//  gap: 0.5rem;
-//  grid-template-columns: repeat(4, minmax(0, 1fr));
-//  padding: 1rem clamp(1rem, 4vw, 3rem);
-//}
+:host {
+  display: block;
+}
 
 .main-navigation {
+  /* Navigation layout */
   display: grid;
-  gap: 0.5rem;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  margin-left: auto;
-  max-width: 850px;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 1rem;
+
+  width: 100%;
   padding: 1rem clamp(1rem, 4vw, 3rem);
+  box-sizing: border-box;
+  /* Background */
+  background: transparent;
+}
+
+/* Profile image */
+.navigation-avatar {
+  /* Easy image size adjustment */
+  --avatar-size: 20rem;
+
+  width: var(--avatar-size);
+  height: var(--avatar-size);
+
+  border-radius: 50%;
+  object-fit: cover;
+
+  /* Adjust image position */
+  transform: translateY(0);
+
+  justify-self: start;
+}
+
+/* Navigation links */
+.main-navigation a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 2.75rem;
+  padding: 0.5rem;
+
+  background: #e1e1e1;
+  color: #171717;
+
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+
+  border-radius: 0.25rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Links layout */
+.main-navigation {
+  grid-template-columns: auto 1fr;
 }
 
 .main-navigation a {
-  align-items: center;
-  background: #e1e1e1;
-  color: #171717;
-  display: flex;
-  font-weight: 700;
-  justify-content: center;
-  min-height: 2.75rem;
-  padding: 0.5rem;
-  text-align: center;
-  text-decoration: none;
+  min-width: 0;
 }
 
+/* Active page */
 .main-navigation a.active {
   background: #707070;
   color: #fff;
 }
 
+/* Hover */
+.main-navigation a:hover {
+  background: #c5c5c5;
+}
+
+/* Keyboard accessibility */
 .main-navigation a:focus-visible {
   outline: 3px solid #075c9d;
   outline-offset: 2px;
 }
 
+/* Desktop navigation links */
+@media (min-width: 521px) {
+  .main-navigation {
+    grid-template-columns: auto repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
 @media (max-width: 520px) {
   .main-navigation {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .navigation-avatar {
+    grid-column: 1 / -1;
+    justify-self: center;
   }
 }

@@ -16,18 +16,35 @@
   },
   "pages": {
     "about": {
-      "intro": { "heading": "Introduction", "body": "PLACEHOLDER: Replace this text with an approved introduction.", "image": { "src": "/assets/placeholders/profile.svg", "alt": "Abstract profile image placeholder" } },
+      "image": {
+        "src": "/assets/placeholders/profile.svg",
+        "alt": "Profile"
+      },
+      "intro": { "heading": "Introduction", "body": "PLACEHOLDER: Replace this text with an approved introduction." },
       "contact": { "heading": "Contact", "links": [{ "label": "PLACEHOLDER professional profile", "href": "https://example.com/?placeholder=professional-profile" }, { "label": "PLACEHOLDER project profile", "href": "https://example.com/?placeholder=contact-link" }] }
     },
     "education": {
+      "image": {
+        "src": "/assets/placeholders/education.svg",
+        "alt": "Education page image"
+      },
       "education": { "heading": "Education", "entries": [{ "title": "PLACEHOLDER education entry", "organization": "PLACEHOLDER institution", "start": "YYYY", "end": "YYYY", "description": "Replace with approved education details." }] },
       "subjects": { "heading": "Subjects", "introduction": "PLACEHOLDER: Add a short subject-area introduction.", "entries": [{ "title": "PLACEHOLDER subject", "description": "Replace with an approved subject description." }] }
     },
     "experience": {
+        "image": {
+        "src": "/assets/placeholders/experience.svg",
+        "alt": "Experience page image"
+      },
       "projects": { "heading": "Projects", "introduction": "PLACEHOLDER: Add a short projects introduction.", "entries": [{ "title": "PLACEHOLDER project", "description": "Replace with an approved project description.", "image": { "src": "/assets/placeholders/project.svg", "alt": "Abstract project image placeholder" }, "links": [{ "label": "PLACEHOLDER project link", "href": "https://example.com/?placeholder=project" }] }] },
       "activities": { "heading": "Activities", "entries": [{ "title": "PLACEHOLDER activity", "description": "Replace with an approved activity description." }] }
     },
-    "plans": { "heading": "Plans", "entries": [{ "title": "PLACEHOLDER plan", "description": "Replace with an approved plan description." }] }
+    "plans": {
+        "image": {
+        "src": "/assets/placeholders/plans.svg",
+        "alt": "Plans page image"
+      },
+      "heading": "Plans", "entries": [{ "title": "PLACEHOLDER plan", "description": "Replace with an approved plan description." }] }
   },
   "privacy": { "heading": "Privacy", "body": "PLACEHOLDER: Replace with the approved public privacy information." }
 }

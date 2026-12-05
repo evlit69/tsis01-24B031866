@@ -16,18 +16,36 @@
   },
   "pages": {
     "about": {
-      "intro": { "heading": "Введение", "body": "ЗАПОЛНИТЕЛЬ: замените этот текст утверждённым описанием.", "image": { "src": "/assets/placeholders/profile.svg", "alt": "Абстрактное изображение-заполнитель профиля" } },
+    "about": {
+      "image": {
+        "src": "/assets/placeholders/profile.svg",
+        "alt": "Profile"
+      },
+      "intro": { "heading": "Введение", "body": "ЗАПОЛНИТЕЛЬ: замените этот текст утверждённым описанием."},
       "contact": { "heading": "Контакты", "links": [{ "label": "ЗАПОЛНИТЕЛЬ: профессиональный профиль", "href": "https://example.com/?placeholder=professional-profile" }, { "label": "ЗАПОЛНИТЕЛЬ: профиль проектов", "href": "https://example.com/?placeholder=contact-link" }] }
     },
     "education": {
+      "image": {
+        "src": "/assets/placeholders/education.svg",
+        "alt": "Education page image"
+      },
       "education": { "heading": "Образование", "entries": [{ "title": "ЗАПОЛНИТЕЛЬ: запись об образовании", "organization": "ЗАПОЛНИТЕЛЬ: учебное заведение", "start": "ГГГГ", "end": "ГГГГ", "description": "Замените утверждённой информацией об образовании." }] },
       "subjects": { "heading": "Предметы", "introduction": "ЗАПОЛНИТЕЛЬ: добавьте краткое описание учебных областей.", "entries": [{ "title": "ЗАПОЛНИТЕЛЬ: предмет", "description": "Замените утверждённым описанием предмета." }] }
     },
     "experience": {
+        "image": {
+        "src": "/assets/placeholders/experience.svg",
+        "alt": "Experience page image"
+      },
       "projects": { "heading": "Проекты", "introduction": "ЗАПОЛНИТЕЛЬ: добавьте краткое описание проектов.", "entries": [{ "title": "ЗАПОЛНИТЕЛЬ: проект", "description": "Замените утверждённым описанием проекта.", "image": { "src": "/assets/placeholders/project.svg", "alt": "Абстрактное изображение-заполнитель проекта" }, "links": [{ "label": "ЗАПОЛНИТЕЛЬ: ссылка на проект", "href": "https://example.com/?placeholder=project" }] }] },
       "activities": { "heading": "Деятельность", "entries": [{ "title": "ЗАПОЛНИТЕЛЬ: деятельность", "description": "Замените утверждённым описанием деятельности." }] }
     },
-    "plans": { "heading": "Планы", "entries": [{ "title": "ЗАПОЛНИТЕЛЬ: план", "description": "Замените утверждённым описанием плана." }] }
+    "plans": {
+        "image": {
+        "src": "/assets/placeholders/plans.svg",
+        "alt": "Plans page image"
+      },
+      "heading": "Планы", "entries": [{ "title": "ЗАПОЛНИТЕЛЬ: план", "description": "Замените утверждённым описанием плана." }] }
   },
   "privacy": { "heading": "Конфиденциальность", "body": "ЗАПОЛНИТЕЛЬ: замените утверждённой публичной информацией о конфиденциальности." }
 }

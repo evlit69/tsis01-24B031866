@@ -20,18 +20,25 @@ export interface SiteContent {
   };
   pages: {
     about: {
-      intro: { heading: string; body: string; image: ImageContent };
+      image: ImageContent;
+      intro: { heading: string; body: string };
       contact: { heading: string; links: LinkContent[] };
     };
     education: {
+      image: ImageContent;
       education: { heading: string; entries: EducationEntry[] };
       subjects: { heading: string; introduction: string; entries: TextEntry[] };
     };
     experience: {
+      image: ImageContent;
       projects: { heading: string; introduction: string; entries: ProjectEntry[] };
       activities: { heading: string; entries: TextEntry[] };
     };
-    plans: { heading: string; entries: TextEntry[] };
+    plans: {
+      image: ImageContent;
+      heading: string;
+      entries: TextEntry[];
+    };
   };
   privacy: { heading: string; body: string };
 }

@@ -2,10 +2,15 @@
 
 ## Project
 Personal website of a student: intro, education, subjects, activities, projects,
-plans, contacts, privacy. Content is stored in a JSON and served by a
-read-only REST API; Angular renders it. Languages: Kazakh (kk), Russian (ru), English (en).
-Public repository, public site, HTTPS only.
+plans, contacts, and privacy. The website is a frontend-only Angular application.
+All website content and translations are stored in static JSON files and loaded
+by the Angular application. No backend, database, or REST API is used.
 
+The website supports three languages: Kazakh (kk), Russian (ru), and English (en).
+Each language has its own URL prefix. The language is determined by the URL.
+
+The project uses a public repository and is deployed as a public website.
+HTTPS is required for the deployed website.
 
 ## Scope
 In scope:   
@@ -13,7 +18,6 @@ In scope:
 - Eight content sections: intro, education, subjects, activities, projects, plans, contacts, privacy.
 - Three-language user interface (kk, ru, en).
 - JSON-based content storage
--  Read-only REST API for retrieving website content.
 
 Out of scope:
 - Registration and authentication.
@@ -25,8 +29,10 @@ Source of truth for requirements: docs/requirements.csv (IDs FR-xx, NFR-xx, US-x
 
 ## Tech stack
 Frontend: Angular + TypeScript
-Data storage: JSON files
-Communication: REST API with JSON responses
+Data storage: Static JSON files
+Styling: SCSS
+Routing: Angular Router
+Internationalization: JSON-based translations for Kazakh (kk), Russian (ru), and English (en).
 
 ## Repository layout
 - src/ : website source files

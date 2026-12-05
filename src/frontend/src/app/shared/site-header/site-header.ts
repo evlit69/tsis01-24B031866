@@ -11,12 +11,8 @@ import { LanguageService } from '../../core/services/language.service';
       <a class="site-title" [href]="'/' + language.language() + '/about'">
         {{ currentContent()?.ui?.siteTitle }}
       </a>
-      <img
-      class="site-avatar"
-      [src]="currentContent()?.pages?.about?.intro?.image?.src"
-      [alt]="currentContent()?.pages?.about?.intro?.image?.alt"
-    />
-      <nav class="language-switcher" [attr.aria-label]="languageSwitcherLabel()">
+       <nav class="language-switcher"
+       [attr.aria-label]="languageSwitcherLabel()">
         @for (code of languageCodes; track code) {
           <button
             type="button"

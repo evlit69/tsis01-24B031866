@@ -16,18 +16,35 @@
   },
   "pages": {
     "about": {
-      "intro": { "heading": "Кіріспе", "body": "ҮЛГІ: бұл мәтінді мақұлданған таныстыру мәтінімен ауыстырыңыз.", "image": { "src": "/assets/placeholders/profile.svg", "alt": "Профильге арналған абстрактілі үлгі сурет" } },
+      "image": {
+        "src": "/assets/placeholders/profile.svg",
+        "alt": "Profile"
+      },
+      "intro": { "heading": "Кіріспе", "body": "ҮЛГІ: бұл мәтінді мақұлданған таныстыру мәтінімен ауыстырыңыз."},
       "contact": { "heading": "Байланыс", "links": [{ "label": "ҮЛГІ: кәсіби профиль", "href": "https://example.com/?placeholder=professional-profile" }, { "label": "ҮЛГІ: жобалар профилі", "href": "https://example.com/?placeholder=contact-link" }] }
     },
     "education": {
+      "image": {
+        "src": "/assets/placeholders/education.svg",
+        "alt": "Education page image"
+      },
       "education": { "heading": "Білім", "entries": [{ "title": "ҮЛГІ: білім туралы жазба", "organization": "ҮЛГІ: оқу орны", "start": "ЖЖЖЖ", "end": "ЖЖЖЖ", "description": "Мақұлданған білім мәліметтерімен ауыстырыңыз." }] },
       "subjects": { "heading": "Пәндер", "introduction": "ҮЛГІ: оқу бағыттары туралы қысқаша мәтін қосыңыз.", "entries": [{ "title": "ҮЛГІ: пән", "description": "Мақұлданған пән сипаттамасымен ауыстырыңыз." }] }
     },
     "experience": {
+        "image": {
+        "src": "/assets/placeholders/experience.svg",
+        "alt": "Experience page image"
+      },
       "projects": { "heading": "Жобалар", "introduction": "ҮЛГІ: жобалар туралы қысқаша мәтін қосыңыз.", "entries": [{ "title": "ҮЛГІ: жоба", "description": "Мақұлданған жоба сипаттамасымен ауыстырыңыз.", "image": { "src": "/assets/placeholders/project.svg", "alt": "Жобаға арналған абстрактілі үлгі сурет" }, "links": [{ "label": "ҮЛГІ: жоба сілтемесі", "href": "https://example.com/?placeholder=project" }] }] },
       "activities": { "heading": "Қызмет", "entries": [{ "title": "ҮЛГІ: қызмет", "description": "Мақұлданған қызмет сипаттамасымен ауыстырыңыз." }] }
     },
-    "plans": { "heading": "Жоспарлар", "entries": [{ "title": "ҮЛГІ: жоспар", "description": "Мақұлданған жоспар сипаттамасымен ауыстырыңыз." }] }
+    "plans": {
+        "image": {
+        "src": "/assets/placeholders/plans.svg",
+        "alt": "Plans page image"
+      },
+      "heading": "Жоспарлар", "entries": [{ "title": "ҮЛГІ: жоспар", "description": "Мақұлданған жоспар сипаттамасымен ауыстырыңыз." }] }
   },
   "privacy": { "heading": "Құпиялылық", "body": "ҮЛГІ: мақұлданған жария құпиялылық ақпаратымен ауыстырыңыз." }
 }

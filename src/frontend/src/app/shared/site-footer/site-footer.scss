@@ -1,7 +1,7 @@
 .site-footer {
   background: #565656;
   color: #fff;
-  margin-top: 4rem;
+  flex-shrink: 0;
   padding: 1.25rem clamp(1rem, 4vw, 3rem);
 }
 

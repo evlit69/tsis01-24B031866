@@ -10,13 +10,20 @@ import { LanguageService } from '../../core/services/language.service';
   imports: [RouterLink, RouterLinkActive],
   template: `
     <nav class="main-navigation" [attr.aria-label]="navigationLabel()">
-      @for (page of pages; track page) {
-        <a
-          [routerLink]="'/' + language.language() + '/' + page"
-          routerLinkActive="active"
-          [attr.aria-current]="isActive(page) ? 'page' : null"
-        >{{ label(page) }}</a>
-      }
+    @if (currentImage(); as image) {
+      <img
+        class="navigation-avatar"
+        [src]="image.src"
+        [alt]="image.alt"
+      />
+    }
+    @for (page of pages; track page) {
+      <a
+        [routerLink]="'/' + language.language() + '/' + page"
+        routerLinkActive="active"
+        [attr.aria-current]="isActive(page) ? 'page' : null"
+      >{{ label(page) }}</a>
+    }
     </nav>
   `,
   styleUrl: './section-navigation.scss',
@@ -38,5 +45,16 @@ export class SectionNavigation {
 
   isActive(page: PageKey): boolean {
     return this.language.page() === page;
+  }
+  currentImage() {
+    const state = this.content.state();
+
+    if (state.status !== 'loaded') {
+      return null;
+    }
+
+    const page = this.language.page();
+
+    return state.content.pages[page].image;
   }
 }

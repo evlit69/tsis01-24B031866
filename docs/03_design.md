@@ -34,12 +34,12 @@ The application does not use a backend or a database
 ## Navigation
 The application uses Angular Router to navigate between the main website sections.  
 
-| Section         | URL                  |
-|-----------------|----------------------|
-| Home            | /                    |  
-| Education       | /education           |
-| Experience      | /experience          |
-| Plans           | /plans               |
+| Section         | URL                                            |
+|-----------------|------------------------------------------------|
+| Home            | /kk/about, /en/about, /ru/about                |  
+| Education       | /kk/education, /en/education, /ru/education    |
+| Experience      | /kk/experience, /en/experience, /ru/experience |
+| Plans           | /kk/plans, /en/plans, /ru/plans                |
 
 Navigation is performed through the main navigation bar.  
 The application supports direct access to individual routes and browser Back/Forward navigation.
@@ -49,7 +49,7 @@ Only the main content area changes when a visitor selects another section.
 ## Language Switching
 MyPage supports three languages:
 - English (EN)
-- Kazakh (KZ)
+- Kazakh (KK)
 - Russian (RU)
 
 The application uses JSON-based internationalization (i18n) to manage translated content.
