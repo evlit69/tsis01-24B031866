@@ -151,18 +151,122 @@
     },
     "experience": {
         "image": {
-        "src": "/assets/images/experience.svg",
+        "src": "/assets/images/experience/experience.jpg",
         "alt": "Experience page image"
       },
-      "projects": { "heading": "Projects", "introduction": "PLACEHOLDER: Add a short projects introduction.", "entries": [{ "title": "PLACEHOLDER project", "description": "Replace with an approved project description.", "image": { "src": "/assets/placeholders/project.svg", "alt": "Abstract project image placeholder" }, "links": [{ "label": "PLACEHOLDER project link", "href": "https://example.com/?placeholder=project" }] }] },
-      "activities": { "heading": "Activities", "entries": [{ "title": "PLACEHOLDER activity", "description": "Replace with an approved activity description." }] }
+      "projects": {
+        "heading": "Projects",
+        "introduction": "In most of my academic projects, I try to take on a leadership role. I am not afraid of responsibility; on the contrary, I enjoy organizing workflows, coordinating the team, and making sure everyone is working towards a common goal. I am always willing to support my teammates, help them overcome challenges, and dedicate extra time to a project when necessary to achieve a truly high-quality result.",
+        "entries": [
+          {
+            "title": "OOP Group Project",
+            "description": "A group project for the Object-Oriented Programming course: a console-based application that simulates the operation of a university.",
+            "image": {
+              "src": "/assets/images/experience/projects/project-1.jpg",
+              "alt": "Abstract project placeholder image"
+            },
+            "links": [
+              {
+                "label": "Repository",
+                "href": "https://github.com/evlit69/oop-project.git"
+              }
+            ]
+          },
+          {
+            "title": "Caesar Cipher",
+            "description": "A small web application that allows users to encrypt and decrypt messages using the Caesar cipher.",
+            "image": {
+              "src": "/assets/images/experience/projects/project-2.jpg",
+              "alt": "Abstract project placeholder image"
+            },
+            "links": [
+              {
+                "label": "Repository",
+                "href": "https://github.com/evlit69/SE_5.git"
+              }
+            ]
+          },
+          {
+            "title": "3D Modeling Projects",
+            "description": "A collection of 3D models I created during my 3D modeling course.",
+            "image": {
+              "src": "/assets/images/experience/projects/project-3.jpg",
+              "alt": "Abstract project placeholder image"
+            },
+            "links": [
+              {
+                "label": "Pinterest",
+                "href": "https://www.pinterest.com/3vlitv1/my-3d-models/"
+              }
+            ]
+          },
+          {
+            "title": "Network Research",
+            "description": "A study of network performance across Kazakhstan using RIPE Atlas measurements.",
+            "image": {
+              "src": "/assets/images/experience/projects/project-4.jpg",
+              "alt": "Abstract project placeholder image"
+            },
+            "links": [
+              {
+                "label": "Learn More",
+                "href": "https://pretalx.ripe.net/capif-5/talk/JZKLEL/"
+              }
+            ]
+          }
+        ]
+      },
+      "activities": {
+        "heading": "Activities",
+        "entries": [
+          {
+            "title": "FEE 1: Teaching Assistant",
+            "description": "Besides computer science, I am also interested in engineering and related subjects. So, when I found out there was an opportunity to become a teaching assistant, I did not hesitate to apply.\n\nMy main responsibilities include grading students' assignments and tests, assisting the instructor with coordinating laboratory sessions, and tidying up the lab after classes."
+          },
+          {
+            "title": "Algorithms and Data Structures: Teaching Assistant",
+            "description": "I particularly enjoyed this course as a student, so when the instructor offered me the opportunity to assist with it a year later, I gladly accepted.\n\nI genuinely enjoy being a teaching assistant. I help students with their questions, supervise tests, assist the instructor with course organization, and help maintain discipline during classes. Since I plan to pursue a research-oriented master's degree in the future, this experience is especially valuable to me."
+          },
+          {
+            "title": "Research Activities",
+            "description": "I believe that computer science, the field that brings us all together, is valuable not only because of its extensive practical applications but also because it contains many unexplored areas that have yet to be fully investigated.\n\nI am currently working on a new network research project under the supervision of Professor Talgat Nurlybayev. I hope we will be able to publish some interesting findings soon."
+          },
+          {
+            "title": "Helping Other Students",
+            "description": "I believe knowledge is one of the greatest and most valuable assets in life. Unfortunately, education is still a privilege that not everyone has equal access to. I believe that science and its benefits should be accessible to everyone who is interested. That is why I am always willing to help students, my classmates, and anyone else who needs support. I offer my help free of charge, never turn away someone who asks for assistance, and expect nothing in return.\n\nThroughout my studies, I have tutored and supported students in the following subjects: Programming Principles 1, Algorithms and Data Structures, Discrete Structures, Differential Equations, and Object-Oriented Programming and Design."
+          },
+          {
+            "title": "Extracurricular Activities",
+            "description": "I love studying and try to dedicate most of my free time to learning. However, I also have other interests.\n\nApart from everything mentioned above, I enjoy building with construction sets, listening to old pop and rock music, practicing Pilates, and drawing."
+          }
+        ]
+      }
     },
     "plans": {
         "image": {
-        "src": "/assets/images/plans.svg",
+        "src": "/assets/images/plans/plans.jpg",
         "alt": "Plans page image"
       },
-      "heading": "Plans", "entries": [{ "title": "PLACEHOLDER plan", "description": "Replace with an approved plan description." }] }
+      "heading": "Plans",
+        "entries": [
+        {
+          "title": "Master's Degree",
+          "description": "After completing my bachelor's degree, I plan to continue my education by pursuing a master's degree. I am particularly interested in the opportunity to study at a university abroad, where I would like to deepen my knowledge of computer science and engineering. For me, a master's degree is not simply the next step in education, but an opportunity to go beyond what I have already learned and explore new directions for professional growth."
+        },
+        {
+          "title": "Research Career",
+          "description": "I would like to explore more than just the practical side of computer science. Research allows me to investigate topics that interest me in greater depth, find unconventional solutions, and contribute to the advancement of science. In the long term, I am considering pursuing an academic career, conducting research, and publishing scientific papers. Perhaps one day, I will even pursue a PhD."
+        },
+        {
+          "title": "Professional Career",
+          "description": "I want to become a skilled professional in software development and computer engineering. I enjoy working on technically challenging problems, understanding how software systems work, and creating solutions that people can genuinely benefit from. In the future, I would like not only to grow as an engineer but also to explore a technical leadership role, combining my technical knowledge with experience in team coordination and management."
+        },
+        {
+          "title": "Learning Foreign Languages",
+          "description": "Learning languages is another goal I would like to dedicate more time to. I am currently studying French, and I enjoy discovering not only new vocabulary and grammar but also the culture of another country. In the future, I want to become fluent in English, continue improving my French, and perhaps start learning another language. I believe that knowing foreign languages opens up many more opportunities for education, career development, and communication with people from all over the world."
+        }
+      ]
+    }
   },
   "privacy": { "heading": "Privacy", "body": "PLACEHOLDER: Replace with the approved public privacy information." }
 }
