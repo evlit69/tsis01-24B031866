@@ -26,7 +26,7 @@ export interface SiteContent {
     };
     education: {
       image: ImageContent;
-      education: { heading: string; entries: EducationEntry[] };
+      education: { heading: string; description: string; entries: EducationEntry[] };
       subjects: { heading: string; introduction: string; entries: TextEntry[] };
     };
     experience: {

@@ -97,11 +97,57 @@
     },
     "education": {
       "image": {
-        "src": "/assets/images/education.svg",
+        "src": "/assets/images/education/education.jpg",
         "alt": "Education page image"
       },
-      "education": { "heading": "Education", "entries": [{ "title": "PLACEHOLDER education entry", "organization": "PLACEHOLDER institution", "start": "YYYY", "end": "YYYY", "description": "Replace with approved education details." }] },
-      "subjects": { "heading": "Subjects", "introduction": "PLACEHOLDER: Add a short subject-area introduction.", "entries": [{ "title": "PLACEHOLDER subject", "description": "Replace with an approved subject description." }] }
+      "education": {
+        "heading": "Education",
+        "description": "Studying is my true passion. I genuinely love my field and enjoy exploring everything related to it. I feel fortunate to be among those people who have found their calling and have the opportunity to pursue something they truly enjoy.\n\nI initially enrolled in the Information Systems program. However, after taking a closer look at the curriculum, I realized that my interests aligned much more closely with Computer Systems and Software. That is why I decided to change my major.\n\nI am currently a third-year student at the School of Information Technology and Engineering.",
+        "entries": [
+        {
+          "title": "School",
+          "organization": "School",
+          "start": "2011",
+          "end": "2020"
+        },
+        {
+          "title": "KBTU",
+          "organization": "University",
+          "start": "2024",
+          "end": "Present"
+        }
+      ]
+    },
+      "subjects": { "heading": "Subjects", "introduction": "I genuinely enjoy studying my major. I find fulfillment in the learning process itself and pursue knowledge not for grades, but out of curiosity and a desire for personal growth. Nevertheless, there are a few subjects that hold a particularly special place in my heart.",
+        "entries": [
+          { "title": "Algorithms & Data Structures",
+            "description": "One of my favorite subjects. I enjoyed exploring different approaches to solving complex problems, fascinating algorithms, and various ways of organizing data. This subject helped me realize that I was in the right place: complex problems never intimidated me; on the contrary, I found them genuinely enjoyable"
+          },
+          {
+            "title": "Computer Architecture",
+            "description": "One of those subjects I was initially a little afraid to study. However, by the end of the course, I was left with nothing but fond memories of it. Learning the subject turned out to be both interesting and enjoyable. On top of that, I had a very knowledgeable and genuinely funny professor, which made the whole learning experience even more pleasant :)"
+          },
+          {
+            "title": "IT Infrastructure and Computer Networks",
+            "description": "My favorite subject, which sparked my passion for research. Throughout the course, our professor introduced us to the fundamentals of academic research and gave us an opportunity to try our hand at writing a research paper of our own.\n\nUnfortunately, my paper was not selected for the academic conference. Nevertheless, the experience was incredibly valuable to me. This subject helped me realize that we should not limit ourselves to practical work alone: there is still so much unexplored in our field that deserves our attention and research."
+          },
+          { "title": "Object-Oriented Programming and Design",
+            "description": "Another one of my favorite subjects. Perhaps because I was already familiar with all the fundamental concepts, it turned out to be one of the easiest courses throughout my studies.\n\nI particularly enjoyed working on a team project, taking on a leadership role, organizing and overseeing the development process, and, most importantly, finally getting to do some real software development."
+          },
+          {
+            "title": "Discrete Structures",
+            "description": "My favorite branch of mathematics, one that truly puts your nerves to the test. Complex problems and elegant solutions — everything I love."
+          },
+          {
+            "title": "French Language",
+            "description": "The most unusual subject on this list. I have never considered myself particularly good at learning foreign languages. Despite that, I have genuinely enjoyed learning a new language and discovering another country's culture through it. Je parle un peu français! :)"
+          },
+          {
+            "title": "3D Modeling",
+            "description": "A subject I chose simply for the joy of it. I've always been interested in fashion, style, and design, and I love bringing my own ideas to life. That's why 3D Modeling became a creative outlet for me — a chance to take a break from a demanding semester and simply let my imagination run free."
+          }
+        ]
+      }
     },
     "experience": {
         "image": {
