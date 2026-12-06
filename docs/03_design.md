@@ -28,7 +28,6 @@ The application does not use a backend or a database
 - Angular Router: Handles navigation between the website sections.
 - Page Components: Display the corresponding personal information.
 - Translation Service: Loads and manages translations from JSON files.
-- localStorage: Stores the visitor's selected language preference.
 - Static Content Files: Store the website content and translated text.
 
 ## Navigation
@@ -60,7 +59,6 @@ The application uses JSON-based internationalization (i18n) to manage translated
 - The JSON translation files contain the localized website content and interface text.  
 - The Angular application loads the required content and displays it through the appropriate components.  
 - The website owner updates the content by modifying the corresponding project files.  
-- The visitor's language preference is stored separately in browser localStorage.  
 - No personal information submitted by visitors is collected or stored by the application.
 
 ##  Design Decisions and Trade-offs

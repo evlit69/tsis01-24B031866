@@ -18,7 +18,7 @@
     "about": {
       "image": {
         "src": "/assets/images/about-page/profile.jpg",
-        "alt": "Profile"
+        "alt": "Фотография профиля"
       },
       "intro": {
         "heading": "Введение",
@@ -39,7 +39,7 @@
               "description": "Мне нравятся яркие образы, необычные цвета и сочетания. Жизнь слишком коротка, чтобы проводить свои дни обыденно. Поэтому я не стесняюсь самовыражаться и люблю яркую одежду.",
               "image": {
                 "src": "/assets/images/about-page/fashion.jpg",
-                "alt": "Fashion"
+                "alt": "Мода и стиль"
               }
             },
             {
@@ -96,7 +96,7 @@
     "education": {
       "image": {
         "src": "/assets/images/education/education.jpg",
-        "alt": "Education page image"
+        "alt": "Изображение страницы образования"
       },
        "education": {
          "heading": "Образование",
@@ -110,9 +110,9 @@
           },
           {
             "title": "KBTU",
-            "organization": "University",
+            "organization": "Университет",
             "start": "2024",
-            "end": "Present"
+            "end": "Сейчас"
           }
         ]
       },
@@ -150,7 +150,7 @@
     "experience": {
         "image": {
         "src": "/assets/images/experience/experience.jpg",
-        "alt": "Experience page image"
+        "alt": "Изображение страницы опыта"
       },
       "projects": { "heading": "Проекты",
         "introduction": "В большинстве учебных проектов я стараюсь брать на себя роль лидера. Меня не пугает ответственность — напротив, мне нравится организовывать рабочий процесс, координировать команду и следить за тем, чтобы все двигались к общей цели. Я всегда готова поддержать участников команды, помочь с решением возникающих трудностей и, если потребуется, посвятить проекту дополнительное время ради действительно качественного результата.",
@@ -226,7 +226,7 @@
     "plans": {
         "image": {
         "src": "/assets/images/plans/plans.jpg",
-        "alt": "Plans page image"
+        "alt": "Изображение страницы планов"
       },
       "heading": "Планы",
       "entries": [

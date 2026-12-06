@@ -78,4 +78,4 @@ The target audience includes:
 
 ### Low Priority
 - Add animations and visual enhancements.
-- Improve interactive elements..
+- Improve interactive elements.

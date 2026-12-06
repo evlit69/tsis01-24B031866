@@ -9,12 +9,14 @@ by the Angular application. No backend, database, or REST API is used.
 The website supports three languages: Kazakh (kk), Russian (ru), and English (en).
 Each language has its own URL prefix. The language is determined by the URL.
 
-The project uses a public repository and is deployed as a public website.
+The project uses a public repository and deployed as a public website.
+Deployment URL: https://evlit69.site.je/en/
 HTTPS is required for the deployed website.
 
 ## Scope
 In scope:   
-- One public personal profile page.
+- One public personal portfolio website.
+- Four localized routes/pages: About, Education, Experience, and Plans.
 - Eight content sections: intro, education, subjects, activities, projects, plans, contacts, privacy.
 - Three-language user interface (kk, ru, en).
 - JSON-based content storage
@@ -35,6 +37,7 @@ Routing: Angular Router
 Internationalization: JSON-based translations for Kazakh (kk), Russian (ru), and English (en).
 
 ## Repository layout
+- ai/ : AI interaction records and related screenshots
 - src/ : website source files
 - docs/ : documentation, requirements.csv, tests.csv, diagrams/, evidence/   
 Follow the existing Angular project structure.  
@@ -47,8 +50,8 @@ The public profile page MUST have:
 - Language buttons: data-testid="lang-kk", "lang-ru", "lang-en".
   If they are inside a mobile menu, the menu toggle button has data-testid="menu".
 - Switching language changes visible text AND <html lang> to kk, ru or en.
-- The public profile page MUST contain all eight content sections.
 - Each section MUST have its corresponding data-section attribute:
+- The public website MUST provide all eight content sections across its four localized routes.
   intro, education, subjects, activities, projects, plans, contact, privacy.
 - Every <img> has a meaningful alt attribute (translated when relevant).
 - No horizontal scrolling at 375 px width.
@@ -59,13 +62,16 @@ Example:
 \<section data-section="education">...\</section>
 
 ## Code conventions
-- UI strings only from the i18n dictionary (src/frontend/ i18n JSON; check the
-  Angular version's static assets folder). Add kk, ru, en keys together,
+- UI strings come from the localized JSON files in
+  src/frontend/public/content/{kk,en,ru}.json and
+  src/frontend/src/app/core/i18n/fallback-ui.json. Add kk, ru, en keys together,
   including errors, labels, aria text and alt text.
-- Content strings come from the API per language; never hard-code content in components.
-- Selected language persists (localStorage or cookie) and applies on every page.
-- Show a loading state and a clear error state if the API is slow or unavailable;
-  markers and section containers still render.
+- Content strings come from static JSON files per language;
+- The selected language is determined by the URL prefix (/kk/, /ru/, /en/) and applies on every page.
+- Language switching preserves the current page whenever possible.
+  never hard-code content in components.
+- Show loading, error, and retry states if static JSON content
+  cannot be loaded.
 - Semantic HTML, mobile-first CSS, keyboard accessible, sufficient contrast.
 - Small functions, meaningful names, comments only where the reason is not obvious.
 - Keep UI and content responsibilities separate.
@@ -99,7 +105,8 @@ Small focused commits: feat:, fix:, test:, docs:. Regular commits, no giant fina
 - All 8 data-section blocks present without login.
 - Every image has alt; no horizontal scroll at 375 px.
 - No http:// assets, no broken links; all routes open directly.
-- Content comes from the API; the page degrades gracefully if the API is slow.
+- Content comes from per-language static JSON files. The page shows loading,
+  error, and retry states when a content file cannot be loaded.
 
 ## Testing rules
 - Follow docs/requirements.csv.

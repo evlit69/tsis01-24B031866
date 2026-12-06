@@ -38,7 +38,7 @@ import { ContentService } from '../../core/services/content.service';
             <div class="timeline-dates">
               <strong>{{ school.start }}</strong>
               <strong>{{ kbtu.start }}</strong>
-              <strong>Present</strong>
+              <strong>{{kbtu.end}}</strong>
             </div>
 
           </div>
