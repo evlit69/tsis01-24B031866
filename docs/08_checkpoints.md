@@ -104,14 +104,14 @@ This document records the five supervision checkpoints conducted during the deve
 
 **Launch information:**
 
-| Item | Details                |
-|---|------------------------|
-| Project | MyPage                 |
-| Hosting | InfinityFree           |
-| Public URL | https://evlit69.site.je/ |
-| Release | v1.0                   |
-| Final commit |                        |
-| Launch date | 2026-12-06             |
+| Item         | Details                                 |
+|--------------|-----------------------------------------|
+| Project      | MyPage                                  |
+| Hosting      | InfinityFree                            |
+| Public URL   | https://evlit69.site.je                 |
+| Release      | v1.0                                    |
+| Final commit | |
+| Launch date  | 2026-12-06                              |
 
 **Outcome:** The website was deployed and made publicly accessible. The final project documentation and launch evidence were prepared for submission.
 

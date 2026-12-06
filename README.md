@@ -37,17 +37,33 @@ No additional UI, animation, or charting library is configured.
 .
 ├── README.md
 ├── AGENTS.md
+├── LICENSES.md
 ├── ai/                              # AI interaction records and screenshots
+├── submission.json                 # Submission metadata
+├── submission/
+│   ├── 01_Report.pdf
+│   ├── 02_Source.pdf
+│   ├── 03_AI_Evidence.pdf
+│   ├── 04_Demo.txt
+│   └── 05_presentation.pptx
 ├── docs/
 │   ├── 01_requirements.md
 │   ├── 02_content_privacy.md
 │   ├── 03_design.md
 │   ├── 04_testing.md
 │   ├── 05_ai_review.md
+│   ├── 06_deployment.md
+│   ├── 07_reflection.md
+│   ├── 08_checkpoints.md
 │   ├── requirements.csv
 │   ├── tests.csv
 │   ├── diagrams/
+│   │   ├── export/
+│   │   ├── sources/
+│   │   └── wireframes/
 │   └── evidence/
+│       ├── deployment-evidence/
+│       ├── exchange-evidence/
 │       ├── review-fix-evidence/
 │       └── test-evidence/
 └── src/
@@ -156,9 +172,9 @@ The language prefix in the URL determines the selected locale. Language buttons 
 
 ## Deployment
 
-The project uses a public repository and deployed as a public website.
-Deployment URL: https://evlit69.site.je/en/
-HTTPS is required for the deployed website.
+The project uses a public repository and deployed as a public website.  
+Deployment URL: https://evlit69.site.je/en/  
+HTTPS is required for the deployed website.  
 
 ## Future Improvements
 

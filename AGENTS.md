@@ -9,9 +9,9 @@ by the Angular application. No backend, database, or REST API is used.
 The website supports three languages: Kazakh (kk), Russian (ru), and English (en).
 Each language has its own URL prefix. The language is determined by the URL.
 
-The project uses a public repository and deployed as a public website.
-Deployment URL: https://evlit69.site.je/en/
-HTTPS is required for the deployed website.
+The project uses a public repository and deployed as a public website.  
+Deployment URL: https://evlit69.site.je   
+HTTPS is required for the deployed website.  
 
 ## Scope
 In scope:   
@@ -37,9 +37,11 @@ Routing: Angular Router
 Internationalization: JSON-based translations for Kazakh (kk), Russian (ru), and English (en).
 
 ## Repository layout
+- README.md, AGENTS.md, LICENSES.md : project overview, agent instructions, and license inventory
 - ai/ : AI interaction records and related screenshots
-- src/ : website source files
-- docs/ : documentation, requirements.csv, tests.csv, diagrams/, evidence/   
+- src/frontend/ : Angular application, configuration, static JSON content, and assets
+- docs/ : requirements, privacy, design, testing, deployment, reflection, and checkpoint documentation; diagrams/ and evidence/
+- submission/ and submission.json : project submission files and metadata
 Follow the existing Angular project structure.  
 Do not introduce additional top-level directories without approval.  
 File and folder names are case-sensitive.  
