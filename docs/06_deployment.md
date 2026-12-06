@@ -68,7 +68,7 @@ The next improvement should be a complete cross-device and cross-language regres
 
 ## 5. Final Release Record
 
-- **Final commit:** `e9060b8420a6a23d9624e37dec644e62c55ae943`
+- **Final commit:** `f6ef8e19c6ccf59c591c856973397946d12c00a3`
 - **Release tag/archive:** `v1.0`
 - **Launch date:** `06.12.2026`
 - **Public HTTPS URL:** https://evlit69.site.je/en/about
