@@ -110,7 +110,7 @@ This document records the five supervision checkpoints conducted during the deve
 | Hosting      | InfinityFree                            |
 | Public URL   | https://evlit69.site.je                 |
 | Release      | v1.0                                    |
-| Final commit | |
+| Final commit |e9060b8420a6a23d9624e37dec644e62c55ae943 |
 | Launch date  | 2026-12-06                              |
 
 **Outcome:** The website was deployed and made publicly accessible. The final project documentation and launch evidence were prepared for submission.
